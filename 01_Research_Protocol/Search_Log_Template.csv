@@ -1,0 +1,3 @@
+search_id,database,platform_or_index,search_date,search_time_timezone,exact_query,filters_applied,result_count,exported_record_count,export_filename,notes
+S001,Scopus,Scopus,,,,,,,,
+S002,Web of Science,Core Collection,,,,,,,,
